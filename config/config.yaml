@@ -1,0 +1,12 @@
+samples:
+  - SRR34104224
+  - SRR34104225
+  - SRR34104226
+  - SRR34104260
+  - SRR34104261
+  - SRR34104262
+
+input_path: /opt/students/asma.malik/alpha_cyp_project/raw_data
+genome_index: /opt/shared/SYSBIO/Mus_musculus.GRCm39/genome
+gtf_file: /opt/shared/SYSBIO/Mus_musculus.GRCm39/genome.gtf
+samplesheet: config/samplesheet.csv

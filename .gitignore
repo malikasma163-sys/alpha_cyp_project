@@ -1,0 +1,15 @@
+# Snakemake
+.snakemake/
+
+# Data
+raw_data/
+results/
+counts/
+
+# R outputs
+*.RDS
+*.pdf
+
+# system
+*.log
+*.tmp
